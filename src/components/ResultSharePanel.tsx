@@ -44,10 +44,7 @@ export default function ResultSharePanel({
     [question.id]
   );
 
-  const playUrl =
-    typeof window !== "undefined"
-      ? window.location.origin + "/"
-      : "https://topoguessr.app/";
+  const playUrl = "https://topoguesser.harunakajima.com/";
 
   const shareText = useMemo(
     () =>
