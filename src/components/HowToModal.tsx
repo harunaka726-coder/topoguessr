@@ -14,12 +14,13 @@ export default function HowToModal({ open, onClose }: HowToModalProps) {
   return (
     <div className="fixed inset-0 z-[55] flex items-center justify-center bg-black/35 p-4">
       <div className="w-full max-w-md rounded-[28px] bg-surface p-6 shadow-xl">
-        <h2 className="mb-3 text-xl font-bold text-primary">
-          {t("firstVisitTitle")}
-        </h2>
-        <p className="mb-6 text-sm text-on-surface-variant">
-          {t("firstVisitBody")}
-        </p>
+        <h2 className="mb-4 text-xl font-bold text-primary">{t("howToTitle")}</h2>
+        <ol className="mb-6 list-decimal space-y-2.5 pl-5 text-sm text-foreground">
+          <li>{t("howTo1")}</li>
+          <li>{t("howTo2")}</li>
+          <li>{t("howTo3")}</li>
+          <li>{t("howTo4")}</li>
+        </ol>
         <button
           type="button"
           onClick={onClose}

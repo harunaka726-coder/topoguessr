@@ -1,0 +1,47 @@
+TopoGuessr — copy for https://harunakajima.com/
+(JA / EN / ES / ZH)
+================================================
+
+
+------------------------------------------------------------
+日本語 (Japanese)
+------------------------------------------------------------
+
+【短い説明】
+地形の断面図を手がかりに、世界地図上のラインを当てる地理クイズ。
+
+【詳細な説明】
+TopoGuessr（トポゲッサー）は、標高断面・距離・方角などのヒントをもとに、世界地図上の「正しいライン」を推測するブラウザゲームです。地図上で始点と終点をクリックして答えを描き、最大5回まで修正できます。回答のたびに誤差フィードバックが得られ、最終スコアは0〜5000点で表示されます。地形図表示や結果のシェア、プレイ履歴にも対応。GeoGuessr風の推理を、地形プロファイルで楽しむ作品です。
+
+
+------------------------------------------------------------
+English
+------------------------------------------------------------
+
+【Short description】
+A geography quiz where you guess a path on the world map from its elevation profile.
+
+【Detailed description】
+TopoGuessr is a browser game where you infer the correct line on a world map using hints such as an elevation cross-section, distance, and bearing. Click a start and end point to draw your answer, with up to five turns to refine it. Each guess gives error feedback, and your final score ranges from 0 to 5000. Features include a topographic map view, result sharing, and play history—GeoGuessr-style deduction built around terrain profiles.
+
+
+------------------------------------------------------------
+Español (Spanish)
+------------------------------------------------------------
+
+【Descripción breve】
+Un quiz geográfico en el que adivinas una ruta en el mapa mundial a partir de su perfil de elevación.
+
+【Descripción detallada】
+TopoGuessr es un juego de navegador en el que deduces la línea correcta en el mapa mundial usando pistas como el perfil topográfico, la distancia y el rumbo. Haz clic en un punto de inicio y otro de fin para dibujar tu respuesta; tienes hasta cinco turnos para mejorarla. Cada intento muestra el error, y la puntuación final va de 0 a 5000. Incluye vista topográfica, compartir resultados e historial de partidas: una experiencia al estilo GeoGuessr centrada en perfiles del terreno.
+
+
+------------------------------------------------------------
+中文 (Chinese)
+------------------------------------------------------------
+
+【简短说明】
+根据地形剖面图，在世界地图上猜测正确路线的地理问答游戏。
+
+【详细说明】
+TopoGuessr 是一款浏览器游戏：你根据海拔剖面、距离和方位等线索，推断世界地图上的正确线段。在地图上点击起点和终点画出答案，最多可尝试 5 轮并获得误差反馈，最终得分范围为 0–5000。支持地形图显示、结果分享与游玩记录。以地形剖面为核心、类似 GeoGuessr 的推理体验。
